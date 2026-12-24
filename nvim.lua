@@ -52,7 +52,6 @@ vim.keymap.set("n", "<leader>cp", "<cmd>let @+=expand(\"%:p\")<cr>")
 
 vim.cmd.autocmd("InsertEnter * let w:relativenumber = &l:relativenumber | setlocal norelativenumber")
 vim.cmd.autocmd("InsertLeave * let &l:relativenumber = get(w:, \"relativenumber\", &l:relativenumber)")
-vim.cmd.autocmd("TextYankPost * lua vim.hl.on_yank()")
 vim.cmd.autocmd("BufWritePre * let w:view = winsaveview() | keeppatterns %s/\\S\\@<=\\s\\+$//e | call winrestview(w:view)")
 vim.cmd.autocmd("TermOpen * startinsert")
 
